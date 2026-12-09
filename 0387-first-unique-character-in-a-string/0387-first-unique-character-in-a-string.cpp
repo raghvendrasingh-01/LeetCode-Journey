@@ -1,14 +1,12 @@
 class Solution {
 public:
     int firstUniqChar(string s) {
-        unordered_map<char,pair<int,int>> f;
-        int c=0;
+        unordered_map<char,int> f;
         for(auto i:s){
-            f[i].first= c++;
-            f[i].second ++;
+            f[i]++;
         }
         for(int i=0; i<s.size(); i++){
-            if(f[s[i]].second == 1)
+            if(f[s[i]] == 1)
                 return i;
         }
         return -1;
