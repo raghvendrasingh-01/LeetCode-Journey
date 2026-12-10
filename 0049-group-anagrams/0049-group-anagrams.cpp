@@ -8,13 +8,10 @@ public:
             sort(temp.begin(), temp.end());
             f[temp].push_back(i);
         }
-
         vector<vector<string>> res;
-
         for(auto i : f) {
             res.push_back(i.second);
         }
-
         return res;
     }
 };
