@@ -2,7 +2,6 @@ class Solution {
 public:
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
         unordered_map<string, vector<string>> f;
-
         for(auto i : strs) {
             string temp = i;
             sort(temp.begin(), temp.end());
