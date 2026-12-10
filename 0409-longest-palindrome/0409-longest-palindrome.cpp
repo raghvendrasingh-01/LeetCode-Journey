@@ -11,7 +11,7 @@ public:
                     num = num + i.second - 1;
                     pre = 1 ;
                 }
-                if(i.second % 2 == 0)
+                else
                     num += i.second;
             }
         
