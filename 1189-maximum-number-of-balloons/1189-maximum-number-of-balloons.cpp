@@ -8,7 +8,7 @@ public:
         }
         f['l']/=2;
         f['o']/=2;
-        string s = "balloon";
+        string s = "balon";
         for(auto i: s){
             if(min > f[i]) min = f[i];
         }    
