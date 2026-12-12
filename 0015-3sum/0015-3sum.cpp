@@ -8,16 +8,20 @@ public:
             if(j > 0 && nums[j] == nums[j-1])
                 continue;
             int target = -nums[j];
-            unordered_map<int,int> f;
-        for(int i = j + 1; i < nums.size(); i++) {
-            int n = target - nums[i];
-            if(f.find(n) != f.end()) {
-                v.push_back({nums[j],n, nums[i]});
-                while(i + 1 < nums.size() && nums[i] == nums[i+1])
-                        i++;
+            int n = nums.size();
+        int i = j + 1, k = n-1;
+        while(i < k){
+            if(nums[i] + nums[k] == target){
+             v.push_back({nums[j],nums[i++],nums[k--]});
+             while(i < k && nums[i] == nums[i-1])
+                i++;
+            while(i < k && nums[k] == nums[k+1])
+                k--;
             }
-
-            f[nums[i]] = i;
+            else if(nums[i] + nums[k] < target)
+            i++;
+            else
+            k--;
         }
         }
         return v;
