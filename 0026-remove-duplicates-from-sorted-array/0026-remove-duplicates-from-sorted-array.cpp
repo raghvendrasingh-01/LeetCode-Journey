@@ -4,7 +4,7 @@ public:
         int i = 0, j = 1;
         int n = nums.size();
         while(j < n){
-            if(nums[j] != nums[i])
+            if(nums[j] != nums[j-1])
                 nums[++i] = nums[j];
             j++;
         }
