@@ -11,7 +11,8 @@ public:
                 low++;
                 flag = 1;
             }
-        if(k == 0) m = max(m, high - low + 1);
+        //if(k == 0) 
+        m = max(m, high - low + 1);
         high++;
         }
         return flag == 1 ? m : n;
