@@ -7,11 +7,11 @@ public:
         m = sum;
         int low = 0, high = k - 1;
         while(high < nums.size()){
-            
+            m = max(m, sum);
             high++;low++;
             if(high == nums.size()) break;
             sum = sum - nums[low - 1] + nums[high];
-            m = max(m, sum);
+            
         }
         return ((double) m) / k;
     }
