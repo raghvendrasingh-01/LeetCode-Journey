@@ -6,11 +6,10 @@ public:
         while(high < n){
             f[s[high]]++;
             int len = high - low + 1;
-            m = *max_element(f.begin(), f.end());
+            m = max(m,f[s[high]]);
             int diff = len - m;
             while(diff > k){
                 f[s[low++]]--;
-                m = *max_element(f.begin(), f.end());
                 len = high - low + 1;
                 diff = len - m;
             }
