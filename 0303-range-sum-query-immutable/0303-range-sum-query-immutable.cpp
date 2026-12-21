@@ -1,14 +1,14 @@
 class NumArray {
 public:
-    vector<int> n; 
+    vector<int> *n; 
     NumArray(vector<int>& nums) {
-        n = nums;
+        n = &nums;
     }
     
     int sumRange(int left, int right) {
         int sum = 0;
         for(int i = left ; i <= right; i++){
-            sum += n[i];
+            sum += (*n)[i];
         }
          return sum;
     }
