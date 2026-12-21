@@ -1,16 +1,16 @@
 class Solution {
 public:
     int pivotIndex(vector<int>& nums) {
-        int n = nums.size();
-        vector<int> prefix(n,0), suffix(n,0);
+        int sum = 0;
+        for(auto i : nums) sum += i;
+        int n = nums.size(), i;
+        vector<int> prefix(n,0);
         
-        for(int i = 1 , j = n -2; i < n; i++, j--){
+        for(i = 1 ; i < n; i++){
             prefix[i] = prefix[i-1] + nums[i-1];
-            suffix[j] = suffix[j + 1] + nums[j + 1];
+            if(prefix[i - 1] == (sum - prefix[i - 1] - nums[i - 1])) return i - 1 ;
         }
-        for(int i = 0; i < n; i++){
-            if(suffix[i] == prefix[i]) return i;
-        }
+        if(prefix[i - 1] == (sum - prefix[i - 1] - nums[i - 1])) return i - 1 ;
     return -1;
 
     }
