@@ -6,12 +6,11 @@ public:
     }
     
     int sumRange(int left, int right) {
-        vector<int> prefix(right + 1, 0);
-        prefix[0] = n[0];
-        for(int i = 1 ; i <= right; i++){
-            prefix[i] = prefix[i - 1] + n[i];
+        int sum = 0;
+        for(int i = left ; i <= right; i++){
+            sum += n[i];
         }
-         return prefix[right] - prefix[left] + n[left];
+         return sum;
     }
     
 };
