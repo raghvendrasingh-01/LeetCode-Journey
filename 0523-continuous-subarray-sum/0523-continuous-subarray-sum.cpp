@@ -9,7 +9,6 @@ public:
             sum += nums[i];
 
             int rem = (sum % k) ;
-            if(rem < 0) rem += k;
             if(f.find(rem) != f.end() ) {
                 if(i - f[rem] >= 2)
                  return true;}
