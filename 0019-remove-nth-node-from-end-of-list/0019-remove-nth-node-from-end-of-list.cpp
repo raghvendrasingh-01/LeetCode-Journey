@@ -44,5 +44,28 @@ public:
             slow -> next = slow -> next -> next;
             return head;
         }
+        //An Interesting Another Method
+        // ListNode dummy(0, head);
+        // ListNode* before = &dummy;
+        // ListNode* cur = head;
+        // while (cur) {
+        //     if (n <= 0) {
+        //         before = before->next;
+        //     }
+        //     cur = cur->next;
+        //     n--;
+        // }
+
+        // // n > length, no need to do anything
+        // if (n > 0) {
+        //     return dummy.next;
+        // }
+
+        // // avoid case: head is null
+        // if (before->next) {
+        //     before->next = before->next->next;
+        // }
+
+        // return dummy.next;
     }
 };
