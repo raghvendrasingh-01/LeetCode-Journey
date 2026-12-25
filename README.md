@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0202-happy-number) |
+| [0234-palindrome-linked-list](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0345-reverse-vowels-of-a-string) |
@@ -257,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0010-regular-expression-matching) |
+| [0234-palindrome-linked-list](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0234-palindrome-linked-list) |
 ## String Matching
 |  |
 | ------- |
@@ -336,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0160-intersection-of-two-linked-lists) |
+| [0234-palindrome-linked-list](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0876-middle-of-the-linked-list) |
 ## Number Theory
 |  |
@@ -368,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0042-trapping-rain-water) |
+| [0234-palindrome-linked-list](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0234-palindrome-linked-list) |
 ## Monotonic Stack
 |  |
 | ------- |
