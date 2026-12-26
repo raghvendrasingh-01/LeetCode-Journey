@@ -10,39 +10,30 @@
  */
 class Solution {
 public: 
-    ListNode* reverseBetween(ListNode* head, int left, int right) {
-
+    ListNode* reverseKGroup(ListNode* head, int k) {
+        if(k == 1 || head == NULL) return head;
         ListNode dummy(0);
         dummy.next = head;
+        ListNode *curr = head;
+        int i = 0;
+        while(curr != NULL) {
+            curr = curr -> next;
+            i++;
+        }
         ListNode* l = &dummy;
-        for(int i = 1; i < left; i++)
-            l = l->next;
-
-        ListNode* curr = l->next;
-        for(int i = 0; i < right - left; i++) {
+        curr = l->next;
+        while(i >= k){
+           
+        for(int j = 0; j < k - 1; j++) {
             ListNode* temp = curr->next;
             curr->next = temp->next;
             temp->next = l->next;
             l->next = temp;
         }
-
+        i -= k;    
+        l = curr;
+        curr = l->next;
+        }
         return dummy.next;
-    }
-
-    ListNode* reverseKGroup(ListNode* head, int k) {
-        ListNode *curr = head;
-        int i = 0, f = 1, l = k;
-        while(curr != NULL) {
-            curr = curr -> next;
-            i++;
-        }
-        while(i >= k){
-            i -= k;
-            head = reverseBetween(head, f, l);
-            f += k;
-            l += k;
-
-        }
-        return head;
     }
 };
