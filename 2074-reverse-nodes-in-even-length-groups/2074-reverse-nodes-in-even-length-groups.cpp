@@ -24,7 +24,7 @@ public:
 
         while(curr != NULL) {
             if(k % 2 == 0) {
-                for(int j = 0; j < k - 1 && curr != NULL; j++) {
+                for(int j = 0; j < k - 1; j++) {
                     ListNode* node = curr->next;
                     curr->next = node->next;
                     node->next = l->next;
@@ -35,7 +35,7 @@ public:
                 curr = curr->next;
             }
             else {
-                for(int j = 0; j < k && curr != NULL; j++) {
+                for(int j = 0; j < k; j++) {
                     l = curr;
                     curr = curr->next;
                 }
