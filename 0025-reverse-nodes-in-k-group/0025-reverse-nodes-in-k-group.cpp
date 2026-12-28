@@ -11,7 +11,7 @@
 class Solution {
 public: 
     ListNode* reverseKGroup(ListNode* head, int k) {
-        if(k == 1 || head == NULL) return head;
+       // if(k == 1 || head == NULL) return head;
         ListNode dummy(0);
         dummy.next = head;
         ListNode *curr = head;
