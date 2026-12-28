@@ -12,7 +12,6 @@ class Solution {
 public:
     ListNode* swapPairs(ListNode* head) {
         int k = 2;
-        if(head == NULL) return head;
         ListNode dummy(0);
         dummy.next = head;
         ListNode *curr = head;
