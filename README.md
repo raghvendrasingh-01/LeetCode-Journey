@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0347-top-k-frequent-elements) |
 | [0414-third-maximum-number](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0414-third-maximum-number) |
+| [0435-non-overlapping-intervals](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0435-non-overlapping-intervals) |
 | [0523-continuous-subarray-sum](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0560-subarray-sum-equals-k) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0152-maximum-product-subarray) |
+| [0435-non-overlapping-intervals](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0435-non-overlapping-intervals) |
 | [0918-maximum-sum-circular-subarray](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -316,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0347-top-k-frequent-elements) |
 | [0414-third-maximum-number](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0414-third-maximum-number) |
+| [0435-non-overlapping-intervals](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0435-non-overlapping-intervals) |
 | [0628-maximum-product-of-three-numbers](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1331-rank-transform-of-an-array](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/1331-rank-transform-of-an-array) |
@@ -390,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0409-longest-palindrome](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0409-longest-palindrome) |
+| [0435-non-overlapping-intervals](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0435-non-overlapping-intervals) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 ## Stack
 |  |
