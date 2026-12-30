@@ -9,24 +9,14 @@ public:
 
 
         while (i < firstList.size() && j < secondList.size()){
-            if(firstList[i][0] <= secondList[j][0]){
-                if(firstList[i][1] >= secondList[j][0]){
-                    res.push_back({secondList[j][0], min(firstList[i][1],secondList[j][1])});
-                }
-                if(firstList[i][1] < secondList[j][1])
-                    i++;
-                else
-                    j++;
-            }
-            else{
-                if(secondList[j][1] >= firstList[i][0]){
-                    res.push_back({firstList[i][0], min(firstList[i][1],secondList[j][1])});
-                }
-                if(firstList[i][1] < secondList[j][1])
-                    i++;
-                else
-                    j++;
-            }
+            int start = max(firstList[i][0],secondList[j][0]);
+            int end = min(firstList[i][1],secondList[j][1]);
+            if (start <= end) res.push_back({start, end});
+            if(firstList[i][1] < secondList[j][1])
+                i++;
+            else
+                j++;
+            
         }
         return res;
 
