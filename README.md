@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0424-longest-repeating-character-replacement) |
 | [0709-to-lower-case](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0796-rotate-string) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1189-maximum-number-of-balloons](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/1189-maximum-number-of-balloons) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2833-furthest-point-from-origin](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/2833-furthest-point-from-origin) |
@@ -408,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0234-palindrome-linked-list) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
 |  |
 | ------- |
