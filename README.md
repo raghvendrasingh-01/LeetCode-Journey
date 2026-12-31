@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0739-daily-temperatures) |
 | [0904-fruit-into-baskets](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0904-fruit-into-baskets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0918-maximum-sum-circular-subarray) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -416,12 +417,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/raghvendrasingh-01/LeetCode-Journey/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
 | ------- |
