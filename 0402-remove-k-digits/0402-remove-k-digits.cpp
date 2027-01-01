@@ -1,6 +1,7 @@
 class Solution {
 public:
     string removeKdigits(string nums, int k) {
+        if(nums.size() <= k) return "0";
         stack<char> st;
         int i = 0;
         st.push(nums[i]);
