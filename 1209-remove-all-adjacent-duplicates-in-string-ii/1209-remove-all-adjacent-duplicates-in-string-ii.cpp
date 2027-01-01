@@ -22,9 +22,13 @@ public:
         s = "";
 
         while(!ch.empty()) {
-            s = string(ch.top().second, ch.top().first) + s;
-            ch.pop();
+            int count = ch.top().second;
+            char c = ch.top().first;
+            while(count--) s += c;
+             ch.pop();
         }
+
+        reverse(s.begin(), s.end());
 
         return s;
     }
